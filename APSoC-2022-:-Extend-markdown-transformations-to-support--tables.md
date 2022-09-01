@@ -32,7 +32,24 @@ Therefore, this project aims to add table support to all the markdown transforma
 - Completed the rules for the HTML transformations.
 - Completed rules for the [Slate DOM transformations](https://github.com/accordproject/markdown-transform/tree/master/packages/markdown-slate).
 - Created two PRs- one for the [models repo](https://github.com/accordproject/models/pull/159) and the other for the [markdown-transform repo](https://github.com/accordproject/markdown-transform/pull/507) (WIP).
-- Tried to test the working of the all the 3 conversions in the front-end but faced some errors and inconsistencies.
-- **July 26, 2022** - talked about the PRs and the difficulties faced during the weekly meetings. Discussed the approach to solve the problems with Dan and Diana. We decided to write up unit tests for all the transformations to eliminate any inconsistencies with the rules written and also to use the template-mark dingus for a visual representation. 
+- Tried to test the working of all the 3 conversions in the front-end but faced some errors and inconsistencies.
+- **July 26, 2022,** - talked about the PRs and the difficulties faced during the weekly meetings. Discussed the approach to solve the problems with Dan and Diana. We decided to write up unit tests for all the transformations to eliminate any inconsistencies with the rules written and also to use the template-mark dingus for a visual representation. 
+
+#### July 26, 2022 - August 3, 2022:
+- Completed the tests for the 3 transformations.
+- All the tests were passing, therefore concluded that the issue is with the UI editor and not the transformations.
+- Edited the markdown-UI editor and doing that fixed some major errors related to the layout of the table.
+- Realised there were some other errors as well related to the UI but decided to fix them later.
+- Got the [models PR](https://github.com/accordproject/models/commit/d96ed86d516cc5f45aa07b5f5a00bcef83d9fcb4) merged.
+- Prepared for the **first demo** - got the copy/paste and roundtrip working in UI-editor and prepared a presentation.
+- **August 1, 2022,** - Discussed the UI progress with Dan and Diana. Talked about the failing build for the [markdown-transform PR](https://github.com/accordproject/markdown-transform/pull/507) and we realised that it was because of the conflicting namespaces of the different models.
+- **August 3, 2022,- First Demo day**.
+
+#### August 3, 2022 - August 9, 2022:
+- Started working on template mark transformation and a new model for the same.
+- Realised that template mark is just an extension of common mark like cicero mark and therefore we do not need to have a separate model for the same.
+- **August 9, 2022,** - Discussed the final demo with the mentors and how we could present the remaining transformations. Decided that it will be done will the help of 'export' buttons in the UI editor which will be installed by Diana.
+
+#### August 9, 2022 - August , 2022:
 
 ### Major Milestones
