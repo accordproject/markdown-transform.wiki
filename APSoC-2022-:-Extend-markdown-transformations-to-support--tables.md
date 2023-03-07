@@ -50,7 +50,5 @@ Therefore, this project aims to add table support to all the markdown transforma
 - Realised that template mark is just an extension of common mark like cicero mark and therefore we do not need to have a separate model for the same.
 - **August 9, 2022,** - Discussed the final demo with the mentors and how we could present the remaining transformations. Decided that it will be done will the help of 'export' buttons in the UI editor which will be installed by Diana.
 
-#### August 9, 2022 - August , 2022:
-- 
 
 ### Major Milestones
